@@ -1,15 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:42b883&height=180&section=header&text=Hi,%20I'm%20Halil%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a3a3a,100:9e9e9e&height=180&section=header&text=Hi,%20I'm%20Halil%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/halililgez">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;.NET+%7C+Vue+%7C+Tauri;Building+desktop+%26+web+apps;Drummer+when+not+coding+%F0%9F%A5%81" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;.NET+%7C+Vue+%7C+Tauri;Building+desktop+%26+web+apps;Drummer+when+not+coding+%F0%9F%A5%81" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/halilgez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Türkiye-E30A17?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=halililgez&style=for-the-badge&color=512BD4&label=Profile+views" />
+  <a href="https://www.linkedin.com/in/halilgez/"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Türkiye-555555?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://komarev.com/ghpvc/?username=halililgez&style=for-the-badge&color=555555&labelColor=1a1a1a&label=Profile+views" />
 </p>
 
 ---
@@ -40,9 +40,9 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=halililgez&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=halililgez&theme=dark&hide_border=true&background=0D1117&ring=C9D1D9&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&stroke=30363D" height="165" />
 </p>
 
 <p align="center"><i>Forever a student.</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:42b883,100:512BD4&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9e9e9e,50:3a3a3a,100:0d0d0d&height=100&section=footer" width="100%"/>
