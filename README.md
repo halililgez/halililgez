@@ -27,6 +27,7 @@
 |---|---|---|
 | [**halisland**](https://github.com/halililgez/halisland) | Dynamic Island for Windows & macOS | Tauri · Vue · C# |
 | [**bestele**](https://github.com/halililgez/bestele) | A digital songwriting notebook for musicians: songs, chords, lyrics, voice memos | Tauri · React |
+| [**ev-et**](https://github.com/halililgez/ev-et) | Wedding trousseau (çeyiz) planner for couples: shared lists, price comparison, budget tracking, real-time sync. [Live demo](https://evet-ceyiz.vercel.app) | Vue · TypeScript · Supabase · PWA |
 
 ### Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/halilgez/)
