@@ -31,4 +31,4 @@
 ### Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/halilgez/)
 
-> *Since the information is inexhaustible, I will always be a student.*
+> *Forever a student.*
