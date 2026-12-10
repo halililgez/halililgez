@@ -1,35 +1,48 @@
-<h1 align="center">Hi, I'm Halil 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:42b883&height=180&section=header&text=Hi,%20I'm%20Halil%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+
 <p align="center">
-  .NET backend developer · Vue · Tauri — based in Türkiye 🇹🇷
+  <a href="https://github.com/halililgez">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;.NET+%7C+Vue+%7C+Tauri;Building+desktop+%26+web+apps;Drummer+when+not+coding+%F0%9F%A5%81" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/halilgez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Türkiye-E30A17?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=halililgez&style=for-the-badge&color=512BD4&label=Profile+views" />
 </p>
 
 ---
 
-### About me
-- 🛠️ ~5 years of building web applications and backend systems, mostly with **.NET / C#**.
-- 🧩 I enjoy backend architecture, crafting UIs, and setting up CI/CD pipelines.
-- 🌱 Always exploring better software design practices.
-- 🥁 When I'm not coding, I'm playing drums.
+### 🧑‍💻 About me
 
-### Tech stack
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+- 🛠️ ~5 years of building full stack web applications: **.NET / C#** on the backend, **Vue** on the frontend
+- 🧩 I enjoy backend architecture, crafting UIs, and setting up CI/CD pipelines
+- 🌱 Always exploring better software design practices
+- 🥁 When I'm not coding, I'm playing drums
 
-### Featured projects
+### 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,ts,vue,react,tauri&perline=7" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,vite,git,github,vercel&perline=7" />
+</p>
+
+### 🚀 Featured projects
+
 | Project | What it does | Stack |
 |---|---|---|
 | [**halisland**](https://github.com/halililgez/halisland) | Dynamic Island for Windows & macOS | Tauri · Vue · C# |
 | [**bestele**](https://github.com/halililgez/bestele) | A digital songwriting notebook for musicians: songs, chords, lyrics, voice memos | Tauri · React |
 | [**ev-et**](https://github.com/halililgez/ev-et) | Wedding trousseau (çeyiz) planner for couples: shared lists, price comparison, budget tracking, real-time sync. [Live demo](https://evet-ceyiz.vercel.app) | Vue · TypeScript · Supabase · PWA |
 
-### Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/halilgez/)
+### 📊 GitHub stats
 
-> *Forever a student.*
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=halililgez&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center"><i>Forever a student.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:42b883,100:512BD4&height=100&section=footer" width="100%"/>
